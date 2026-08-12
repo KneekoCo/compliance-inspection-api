@@ -1,0 +1,9 @@
+{
+  "label": "Compliance Inspection API",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "Compliance Inspection API",
+    "description": "Record and track regulated equipment inspections. Start with the Quickstart, then set up authentication, then explore the endpoint reference."
+  }
+}
